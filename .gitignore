@@ -1,0 +1,22 @@
+# API 密钥
+api_key.txt
+
+# 数据库运行时文件
+learning_data.db
+learning_data.db-shm
+learning_data.db-wal
+learning_data.json
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# IDE
+.vscode/
+
+# 旧版本压缩包
+*.zip
