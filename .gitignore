@@ -1,0 +1,10 @@
+api_key.txt
+*.db
+*.db-shm
+*.db-wal
+learning_data.json
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
